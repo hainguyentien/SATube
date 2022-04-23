@@ -311,3 +311,7 @@ static String getGitWorkingBranch() {
         return ""
     }
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
