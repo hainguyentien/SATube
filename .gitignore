@@ -16,5 +16,6 @@ app/release/
 *.project
 *.settings
 bin/
-.vscode/
 *.code-workspace
+config.bat
+node_modules
